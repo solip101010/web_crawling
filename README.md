@@ -218,3 +218,4 @@ area, search_category, name, type, category, rating, visitor_review_count, blog_
   값을 보수적으로 유지하세요.
 - 네이버 페이지 구조는 자주 바뀝니다. 위 "셀렉터가 깨졌을 때" 절을 참고해 상수부를
   주기적으로 점검/갱신하세요.
+"# web_crawling" 
